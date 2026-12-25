@@ -1,0 +1,6 @@
+# Pricing
+
+- [2026-12-21] Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at unchanged API rates: Opus 5.6 stays $4/$20 per million input/output tokens, Sonnet 5.6 stays $2/$10. [Source](https://www.vktr.com/ai-platforms/claude-opus-56-and-sonnet-56-arrive-with-same-pricing/)
+- [2026-12-01] Google's promotional Gemini 4 Argon rate ended Nov 30; standard Gemini 4 Carbon/Argon Vertex AI pricing took effect Dec 1 (reports of prices roughly doubling vs. the promo rate — worth re-checking against the live pricing page, as another source claims top-tier prices fell ~20% around the same time). [Source](https://cloud.google.com/vertex-ai/generative-ai/pricing)
+- [2026-12-01] OpenAI deprecated its Prompts, Evals, and Agent Builder tools (effective Nov 30) and retired the gpt-image-1-mini and gpt-image-1.5 image models (effective Dec 1). [Source](https://buttondown.com/limitdigest/archive/limitdigest-gemini-4-api-prices-double-plus-5-new/)
+- [2026-12] Moonshot AI announced it will retire all K2 model versions from its API by the end of December 2026. [Source](https://discuss.huggingface.co/t/llm-api-prices-in-october-gemini-doubling-in-dec-jan-gemini-2-5-rerouted-dec-1-mistral-large-4-up-then-down/191463)
