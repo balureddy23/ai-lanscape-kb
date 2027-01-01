@@ -15,4 +15,4 @@ Each entry is a dated bullet (`- [YYYY-MM-DD] ...`) with a one-line summary and 
 
 This repo is refreshed weekly by an automated agent, every Friday. Each run researches the past 7 days, adds only genuinely new items (no duplicates, nothing rewritten), and logs a summary to `changelog.md`.
 
-Last updated: 2026-12-25
+Last updated: 2027-01-01
